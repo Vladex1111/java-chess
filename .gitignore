@@ -1,0 +1,15 @@
+# Java
+*.class
+*.log
+*.ctxt
+hs_err_pid*
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# OS
+.DS_Store
+Thumbs.db
+
